@@ -2,7 +2,7 @@ isalectrique.bsky.social
 polpolino604.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
-racelardfachotroll.bsky.social
+periclestibo.bsky.social
 wpbgrenoble.bsky.social
 marie-brude.bsky.social
 pepshroc.bsky.social
@@ -714,6 +714,7 @@ napololo.bsky.social
 onycroitsansx.bsky.social
 jackvettriano.bsky.social
 handle.invalid
+contreligne.bsky.social
 tblanc72.bsky.social
 zoubazouba.bsky.social
 femmelibertevie.bsky.social
