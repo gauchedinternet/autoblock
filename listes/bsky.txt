@@ -55,7 +55,7 @@ lol74.bsky.social
 vincegossare.bsky.social
 scarwolf1.bsky.social
 jeandemazargues.bsky.social
-arnaudclement.wsocial.eu
+handle.invalid
 havard.mu.social
 obiwan53.bsky.social
 valjo2b.bsky.social
@@ -822,7 +822,6 @@ toadvousepie.bsky.social
 jackpayet.bsky.social
 carmebertrull.bsky.social
 latruie93.bsky.social
-jeanmarielepen93.bsky.social
 aexterminateur.bsky.social
 rhodanbucco58.bsky.social
 camerone59.bsky.social
