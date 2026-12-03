@@ -1,3 +1,4 @@
+gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
 isalectrique.bsky.social
@@ -55,12 +56,11 @@ lol74.bsky.social
 vincegossare.bsky.social
 scarwolf1.bsky.social
 jeandemazargues.bsky.social
-handle.invalid
+arnaudclement.wsocial.eu
 havard.mu.social
 obiwan53.bsky.social
 valjo2b.bsky.social
 gladiacrank.bsky.social
-ronald-dump.bsky.social
 canadianjedi71.bsky.social
 rando-84.bsky.social
 audranou.bsky.social
