@@ -1,6 +1,7 @@
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
+maximedelatour.bsky.social
 isalectrique.bsky.social
 polpolino604.bsky.social
 fabricepsb.bsky.social
@@ -59,7 +60,6 @@ jeandemazargues.bsky.social
 arnaudclement.wsocial.eu
 havard.mu.social
 obiwan53.bsky.social
-valjo2b.bsky.social
 gladiacrank.bsky.social
 canadianjedi71.bsky.social
 rando-84.bsky.social
@@ -123,7 +123,6 @@ sltlesloosers.bsky.social
 legrandsarrazin.bsky.social
 carracasthehutt.bsky.social
 rubberleatherbbc.bsky.social
-fogson.bsky.social
 bilig.bsky.social
 dboffard.bsky.social
 guillaume7273.bsky.social
@@ -1036,7 +1035,6 @@ regis-le-coz-pmf.bsky.social
 sakharine.bsky.social
 kepfren.bsky.social
 nort99.bsky.social
-le-grinch.bsky.social
 sihameassbague.bsky.social
 thibaultcandau.bsky.social
 fokewoke.bsky.social
@@ -1510,7 +1508,6 @@ pamichelle.bsky.social
 brianna.bsky.social
 gello-kennedy.bsky.social
 notrobertfkennedy.bsky.social
-deltadawn7.bsky.social
 drea4343.bsky.social
 sheppie.bsky.social
 djtrumpwon2024.bsky.social
@@ -1950,7 +1947,6 @@ tronaldtrump.bsky.social
 taylorbrinson.bsky.social
 paulaineru.bsky.social
 devldog1775.bsky.social
-dexthesex.bsky.social
 bbobynator.bsky.social
 gamotouspoustides.bsky.social
 zraydadbod.bsky.social
