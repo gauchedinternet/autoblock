@@ -1074,7 +1074,6 @@ webnet.bsky.social
 zfemonamour.bsky.social
 emmaraph.bsky.social
 monalulu29.bsky.social
-apero64.bsky.social
 irish5960.bsky.social
 axelsitges.bsky.social
 ronan293.bsky.social
