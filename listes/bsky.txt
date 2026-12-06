@@ -1,3 +1,4 @@
+youkio.bsky.social
 mlakitu6987.bsky.social
 pepin33.bsky.social
 raisonnable.bsky.social
@@ -1707,7 +1708,7 @@ mfrlucidite92.bsky.social
 mikacam.bsky.social
 lepaladin.bsky.social
 ezra-33.bsky.social
-mpcofficiel.bsky.social
+mateopc.bsky.social
 mctintin.bsky.social
 kermitgreen.bsky.social
 lolo83.bsky.social
