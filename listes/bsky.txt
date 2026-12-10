@@ -1,3 +1,7 @@
+laurentja.bsky.social
+jayjaybibi.bsky.social
+mpo88.bsky.social
+eugeniop.bsky.social
 neledipamaman.bsky.social
 henriksander.bsky.social
 shadowops.bsky.social
@@ -10,7 +14,6 @@ l0mbroso.bsky.social
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
-maximedelatour.bsky.social
 isalectrique.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
@@ -1132,6 +1135,7 @@ abitoff.bsky.social
 phildelain.bsky.social
 dextercmoi.bsky.social
 brandonzuckito.bsky.social
+unreal-memories.bsky.social
 hsehnamap.bsky.social
 pc19.bsky.social
 carbolite.bsky.social
