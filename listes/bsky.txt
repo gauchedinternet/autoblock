@@ -1,3 +1,4 @@
+attentif01.bsky.social
 laurentja.bsky.social
 jayjaybibi.bsky.social
 mpo88.bsky.social
@@ -14,6 +15,7 @@ l0mbroso.bsky.social
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
+maximedelatour.bsky.social
 isalectrique.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
@@ -808,6 +810,7 @@ gastoncailleux.bsky.social
 robdeyg.bsky.social
 noelie44.bsky.social
 ironda3.bsky.social
+jade-bx.bsky.social
 jeanpire.bsky.social
 saynotonogg.bsky.social
 lannig29.bsky.social
@@ -1442,7 +1445,7 @@ justalivingman.bsky.social
 ghostofbenmartin.bsky.social
 soulwinnerforjesus.bsky.social
 kieslowski.bsky.social
-ali1357.bsky.social
+handle.invalid
 margotsibley25.bsky.social
 mary247365.bsky.social
 brianfuller.bsky.social
