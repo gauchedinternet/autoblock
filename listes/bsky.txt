@@ -1,3 +1,5 @@
+jerome70.bsky.social
+sebctout.bsky.social
 stefan-mg.bsky.social
 attentif01.bsky.social
 laurentja.bsky.social
@@ -148,6 +150,7 @@ roiorycteropes.bsky.social
 veritascivis.bsky.social
 xavierprigent4.bsky.social
 jacapel.bsky.social
+arnaud-jumaire.bsky.social
 henrypierrem.bsky.social
 tomoffrance.bsky.social
 lecoqnoirfrance.bsky.social
@@ -405,7 +408,7 @@ cricrimor.bsky.social
 lyon69002.bsky.social
 mdr2706.bsky.social
 zionist-maga.bsky.social
-levraibernard.bsky.social
+lfi-forever.bsky.social
 toutirabien.bsky.social
 nevio1965.bsky.social
 rosenad.bsky.social
