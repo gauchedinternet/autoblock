@@ -234,7 +234,6 @@ patricka350.bsky.social
 francisluther.bsky.social
 sylviebielle.bsky.social
 thespectator1828.bsky.social
-charlesghart.bsky.social
 nondairycanary.bsky.social
 printermunition.bsky.social
 pizelthetwizel.bsky.social
@@ -403,7 +402,6 @@ arnotlse.bsky.social
 pamperigouste.bsky.social
 bakou924.bsky.social
 remyletourneur.bsky.social
-midwitmorality.bsky.social
 cricrimor.bsky.social
 lyon69002.bsky.social
 mdr2706.bsky.social
