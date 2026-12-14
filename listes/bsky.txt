@@ -1,3 +1,6 @@
+vaderetro.bsky.social
+loejo.bsky.social
+toutestrelatif.bsky.social
 jerome70.bsky.social
 sebctout.bsky.social
 stefan-mg.bsky.social
@@ -120,7 +123,7 @@ noonienounou.bsky.social
 jma-064.bsky.social
 dadataillanbis.bsky.social
 bruno.lohy.eu
-francis-nabro20.bsky.social
+francis-nabro20.eurosky.social
 indy75012.eurosky.social
 legrofa.bsky.social
 soeurfoune.bsky.social
@@ -296,7 +299,7 @@ jeanfr18.bsky.social
 chrisgluf.bsky.social
 mlv56.bsky.social
 marie-abalea.bsky.social
-ridooben.bsky.social
+ridooben.eurosky.social
 charlatanbagarre.bsky.social
 annwilliams.bsky.social
 franciscopolis.bsky.social
@@ -872,7 +875,7 @@ arnault75.bsky.social
 ze-seuguh.bsky.social
 bhanau.bsky.social
 rombelge.bsky.social
-fassty100.bsky.social
+fassty100.eurosky.social
 ellision.bsky.social
 fcitoyennes.bsky.social
 rauze9.bsky.social
