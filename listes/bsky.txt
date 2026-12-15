@@ -1,3 +1,4 @@
+rampanen.bsky.social
 petersplaff.bsky.social
 vaderetro.bsky.social
 loejo.bsky.social
@@ -21,7 +22,6 @@ l0mbroso.bsky.social
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
-maximedelatour.bsky.social
 isalectrique.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
@@ -34,7 +34,6 @@ anthropocene-man.bsky.social
 manchedave47.bsky.social
 ici-et-maintenant.bsky.social
 philippemonteil.bsky.social
-molomolotov505.bsky.social
 zenven65.bsky.social
 isga01.bsky.social
 agets3.bsky.social
