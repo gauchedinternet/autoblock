@@ -1,3 +1,4 @@
+eltan.bsky.social
 rampanen.bsky.social
 petersplaff.bsky.social
 vaderetro.bsky.social
