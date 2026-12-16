@@ -22,6 +22,7 @@ l0mbroso.bsky.social
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
+maximedelatour.bsky.social
 isalectrique.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
@@ -404,6 +405,7 @@ arnotlse.bsky.social
 pamperigouste.bsky.social
 bakou924.bsky.social
 remyletourneur.bsky.social
+midwitmorality.bsky.social
 cricrimor.bsky.social
 lyon69002.bsky.social
 mdr2706.bsky.social
