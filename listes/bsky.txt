@@ -1,3 +1,4 @@
+armandiumnik.bsky.social
 eltan.bsky.social
 rampanen.bsky.social
 petersplaff.bsky.social
@@ -598,7 +599,7 @@ manu-torrans.bsky.social
 mouchonnicolas.bsky.social
 sandrocenour.bsky.social
 perroc.bsky.social
-ornicare.bsky.social
+ornicare.eurosky.social
 arnaudbzh.bsky.social
 sanfreeze.bsky.social
 adieu344.bsky.social
