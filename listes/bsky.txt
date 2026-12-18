@@ -1,3 +1,4 @@
+goufeld.bsky.social
 deuspock.bsky.social
 skeptic-mike.bsky.social
 legrandremplaceur.bsky.social
@@ -28,7 +29,6 @@ l0mbroso.bsky.social
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
-maximedelatour.bsky.social
 isalectrique.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
