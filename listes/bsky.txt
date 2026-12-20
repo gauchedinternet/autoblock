@@ -29,7 +29,6 @@ l0mbroso.bsky.social
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
-maximedelatour.bsky.social
 isalectrique.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
@@ -244,6 +243,7 @@ patricka350.bsky.social
 francisluther.bsky.social
 sylviebielle.bsky.social
 thespectator1828.bsky.social
+charlesghart.bsky.social
 nondairycanary.bsky.social
 printermunition.bsky.social
 pizelthetwizel.bsky.social
