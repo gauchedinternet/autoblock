@@ -1,3 +1,4 @@
+jardin39.bsky.social
 goufeld.bsky.social
 deuspock.bsky.social
 skeptic-mike.bsky.social
@@ -820,7 +821,6 @@ gastoncailleux.bsky.social
 robdeyg.bsky.social
 noelie44.bsky.social
 ironda3.bsky.social
-jade-bx.bsky.social
 jeanpire.bsky.social
 saynotonogg.bsky.social
 lannig29.bsky.social
