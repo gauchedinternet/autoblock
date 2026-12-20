@@ -244,6 +244,7 @@ patricka350.bsky.social
 francisluther.bsky.social
 sylviebielle.bsky.social
 thespectator1828.bsky.social
+charlesghart.bsky.social
 nondairycanary.bsky.social
 printermunition.bsky.social
 pizelthetwizel.bsky.social
@@ -821,7 +822,6 @@ gastoncailleux.bsky.social
 robdeyg.bsky.social
 noelie44.bsky.social
 ironda3.bsky.social
-jade-bx.bsky.social
 jeanpire.bsky.social
 saynotonogg.bsky.social
 lannig29.bsky.social
