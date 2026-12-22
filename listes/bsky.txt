@@ -1,3 +1,8 @@
+jokedaniels.bsky.social
+cepamoa.bsky.social
+artisanpassion.bsky.social
+continuuum.bsky.social
+bsxo.bsky.social
 may-actu.bsky.social
 plomplom1.bsky.social
 a-in.bsky.social
@@ -1309,7 +1314,6 @@ apassapa.bsky.social
 maluchon.bsky.social
 alcapote.bsky.social
 gxvi.bsky.social
-opiomi.bsky.social
 demostene35.bsky.social
 drchampo.bsky.social
 technovolaille.bsky.social
