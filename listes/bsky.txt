@@ -41,7 +41,6 @@ l0mbroso.bsky.social
 gilles102.bsky.social
 cidherai.bsky.social
 jakk666.bsky.social
-maximedelatour.bsky.social
 isalectrique.bsky.social
 fabricepsb.bsky.social
 mbreamworthy.eurosky.social
@@ -95,7 +94,7 @@ lol74.bsky.social
 vincegossare.bsky.social
 scarwolf1.bsky.social
 jeandemazargues.bsky.social
-arnaudclement.wsocial.eu
+handle.invalid
 havard.mu.social
 obiwan53.bsky.social
 gladiacrank.bsky.social
