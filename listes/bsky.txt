@@ -1,3 +1,4 @@
+jokedaniels.bsky.social
 cepamoa.bsky.social
 artisanpassion.bsky.social
 continuuum.bsky.social
@@ -8,7 +9,6 @@ a-in.bsky.social
 sergepayeur.bsky.social
 ninou33.bsky.social
 fra1964.bsky.social
-titi22222.bsky.social
 gregzaf.bsky.social
 jardin39.bsky.social
 goufeld.bsky.social
