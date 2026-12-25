@@ -100,7 +100,7 @@ lol74.bsky.social
 vincegossare.bsky.social
 scarwolf1.bsky.social
 jeandemazargues.bsky.social
-handle.invalid
+arnaudclement.wsocial.eu
 havard.mu.social
 obiwan53.bsky.social
 gladiacrank.bsky.social
@@ -1008,7 +1008,6 @@ hubertq.bsky.social
 symuli.bsky.social
 johndo94.bsky.social
 siocnarf13011.bsky.social
-marcel-lambert.bsky.social
 esteban-sle.bsky.social
 bsnoeck.bsky.social
 larmesdegauchiasse.bsky.social
