@@ -1,4 +1,3 @@
-aureliengiraux.bsky.social
 bvoltaire.fr.web.brid.gy
 levenoz.bsky.social
 tournesol62.bsky.social
@@ -182,7 +181,6 @@ roiorycteropes.bsky.social
 veritascivis.bsky.social
 xavierprigent4.bsky.social
 jacapel.bsky.social
-arnaud-jumaire.bsky.social
 henrypierrem.bsky.social
 tomoffrance.bsky.social
 lecoqnoirfrance.bsky.social
