@@ -1,3 +1,4 @@
+aureliengiraux.bsky.social
 bvoltaire.fr.web.brid.gy
 levenoz.bsky.social
 tournesol62.bsky.social
@@ -1115,6 +1116,7 @@ webnet.bsky.social
 zfemonamour.bsky.social
 emmaraph.bsky.social
 monalulu29.bsky.social
+apero64.bsky.social
 irish5960.bsky.social
 axelsitges.bsky.social
 ronan293.bsky.social
